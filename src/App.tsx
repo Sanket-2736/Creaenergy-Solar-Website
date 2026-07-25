@@ -1,9 +1,11 @@
 import { useState } from 'react';
 import SolarCanvas from './components/SolarCanvas';
-import Hero from './components/Hero';
+import EngineerDeskHero from './components/EngineerDeskHero';
+import BlueprintViewer from './components/BlueprintViewer';
 import WhoWeAre from './components/WhoWeAre';
 import OurServices from './components/OurServices';
 import MeetExperts from './components/MeetExperts';
+import CorkBoard from './components/CorkBoard';
 import Contact from './components/Contact';
 import { ArrowUp, Sparkles } from 'lucide-react';
 
@@ -33,12 +35,24 @@ export default function App() {
         ></div>
       </div>
 
+      {/* Floating 3D Frame HUD Badge */}
+      <div className="fixed bottom-6 left-6 z-40 hidden sm:flex items-center gap-2.5 bg-black/70 backdrop-blur-xl border border-white/15 px-4 py-2 rounded-full text-xs font-mono text-gray-300 shadow-2xl">
+        <div className="w-2 h-2 rounded-full bg-[#ccff00] animate-pulse"></div>
+        <span>3D MODEL FRAME: {String(currentFrame).padStart(3, '0')} / 239</span>
+      </div>
+
       {/* Main Content Layout */}
       <main id="hero" className="relative z-10 max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-16 space-y-16 sm:space-y-24">
-        <Hero />
+        {/* Top-Down Engineer's Wooden Desk Hero Section */}
+        <EngineerDeskHero />
+        
+        {/* Rolled Blueprint Component */}
+        <BlueprintViewer />
+
         <WhoWeAre />
         <OurServices />
         <MeetExperts />
+        <CorkBoard />
         <Contact />
 
         {/* Footer */}
@@ -56,6 +70,7 @@ export default function App() {
               <a href="#whoweare" className="hover:text-[#ccff00] transition">About Us</a>
               <a href="#services" className="hover:text-[#ccff00] transition">Services</a>
               <a href="#experts" className="hover:text-[#ccff00] transition">Team</a>
+              <a href="#corkboard-section" className="hover:text-[#ccff00] transition">Projects Board</a>
               <a href="#contact-section" className="hover:text-[#ccff00] transition">Contact</a>
             </div>
 

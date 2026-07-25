@@ -25,6 +25,7 @@ export default function Hero() {
           <a href="#whoweare" className="text-gray-200 hover:text-white transition">About</a>
           <a href="#services" className="text-gray-200 hover:text-white transition">Services</a>
           <a href="#experts" className="text-gray-200 hover:text-white transition">Team</a>
+          <a href="#corkboard-section" className="text-gray-200 hover:text-white transition">Projects Board</a>
           <a href="#contact-section" className="text-gray-200 hover:text-white transition">Contact</a>
         </div>
 
@@ -53,6 +54,8 @@ export default function Hero() {
           <a href="#whoweare" className="text-gray-300 hover:text-white" onClick={() => setMobileMenuOpen(false)}>About Us</a>
           <a href="#services" className="text-gray-300 hover:text-white" onClick={() => setMobileMenuOpen(false)}>Services</a>
           <a href="#experts" className="text-gray-300 hover:text-white" onClick={() => setMobileMenuOpen(false)}>Team</a>
+          <a href="#corkboard-section" className="text-gray-300 hover:text-white" onClick={() => setMobileMenuOpen(false)}>Projects Board</a>
+          <a href="#contact-section" className="text-gray-300 hover:text-white" onClick={() => setMobileMenuOpen(false)}>Contact</a>
           <button className="flex items-center justify-center gap-2 bg-[#ccff00] text-black px-4 py-2.5 rounded-full font-semibold text-sm mt-2">
             Get Started <ArrowUpRight size={16} />
           </button>

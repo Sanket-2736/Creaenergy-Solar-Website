@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
-const TOTAL_FRAMES = 238; // Total frame count available in /frames
+const TOTAL_FRAMES = 240; // Total frame count available in /frames
 const FRAME_PATH_PREFIX = '/frames/frame_';
 const FRAME_PATH_SUFFIX = '.png';
 
