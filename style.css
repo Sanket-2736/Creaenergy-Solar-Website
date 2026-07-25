@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  background-color: #000000;
+  overflow-x: hidden;
+  /* Hide scrollbar for a clean cinematic view while preserving scroll functionality */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE / Edge */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none; /* Chrome / Safari / Opera */
+}
+
+#solar-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  z-index: 1;
+  pointer-events: none;
+}
+
+#scroll-spacer {
+  height: 5000px; /* Provides ample scroll depth for smooth 238 frame playback */
+  width: 100%;
+  pointer-events: none;
+}

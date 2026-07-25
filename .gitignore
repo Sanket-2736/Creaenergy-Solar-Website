@@ -1,0 +1,8 @@
+node_modules/
+dist/
+frames/
+temp_zip/
+*.zip
+.env
+.vscode/
+.idea/
